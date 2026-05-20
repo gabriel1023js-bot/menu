@@ -1,0 +1,14 @@
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\bin\Debug\net8.0\menu.exe
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\bin\Debug\net8.0\menu.deps.json
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\bin\Debug\net8.0\menu.runtimeconfig.json
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\bin\Debug\net8.0\menu.dll
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\bin\Debug\net8.0\menu.pdb
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\obj\Debug\net8.0\menu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\obj\Debug\net8.0\menu.AssemblyInfoInputs.cache
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\obj\Debug\net8.0\menu.AssemblyInfo.cs
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\obj\Debug\net8.0\menu.csproj.CoreCompileInputs.cache
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\obj\Debug\net8.0\menu.dll
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\obj\Debug\net8.0\refint\menu.dll
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\obj\Debug\net8.0\menu.pdb
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\obj\Debug\net8.0\menu.genruntimeconfig.cache
+C:\Users\70711113408\Desktop\meuprimeiromenu\menu\obj\Debug\net8.0\ref\menu.dll
